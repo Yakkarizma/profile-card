@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght,YOPQ@100..900,300&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --Blue-600: hsl(185, 75%, 39%);
+    --Navy-950: hsl(229, 23%, 23%);
+    --Gray-500: hsl(227, 10%, 46%);
+    --Gray-100: hsl(225, 10%, 92%);
+}
+
+body{
+    font-size: 18px;
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:"YOPQ" 300;
+    color: var(--Gray-500);
+    min-height: 100vh;
+    overflow: hidden;
+    background-color: var(--Blue-600);
+    background-image: url("img/bg-pattern-top.svg"), url("img/bg-pattern-bottom.svg");
+    background-repeat: no-repeat, no-repeat;
+    background-position: right 70vw bottom 45vh, left 70vw top 45vh;
+}
+
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1,h2{
+    font-family: "Kumbh Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    font-variation-settings:"YOPQ" 300;
+    color: var(--Navy-950);
+}
+
+.icerik{
+    border-radius: 10px;
+    width: 500px;
+    background-color: var(--Gray-100);
+}
+
+.profil-arkaplan img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 10px 10px 0px 0px;
+    overflow: hidden;
+}
+
+.kisi-bilgi-1{
+    text-align: center;
+}
+
+.avatar{
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    border: 5px solid var(--Gray-100);
+    display: block;
+    margin: -55px auto 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.isim{
+    margin-bottom: 10px;
+}
+
+.isim span{
+    font-weight: 500;
+    margin-left: 5px;
+    color: var(--Gray-500);
+}
+
+.konum{
+    font-weight: 500;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.border{
+    border: 1px solid #e0e0e0;
+}
+
+.kisi-bilgi-2{
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.kisi-bilgi-2 span{
+    font-size: 14px;
+    letter-spacing: 2px;
+}
