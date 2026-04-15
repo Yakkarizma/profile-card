@@ -48,7 +48,7 @@ h1,h2{
 
 .icerik{
     border-radius: 10px;
-    width: 500px;
+    width: 400px;
     background-color: var(--Gray-100);
 }
 
@@ -105,4 +105,36 @@ h1,h2{
 .kisi-bilgi-2 span{
     font-size: 14px;
     letter-spacing: 2px;
+}
+
+@media (max-width: 500px) {
+    body{
+        background-position: right 50vw bottom 35vh, left 50vw top 35vh;
+    }
+    .icerik{
+        width:300px;
+    }
+    .avatar{
+        width: 100px;
+        height: 100px;
+    }
+    .isim{
+        font-size: 20px;
+    }
+    .isim span{
+        font-size: 18px;
+    }
+    .konum{
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+    .kisi-bilgi-2 h2{
+        font-size: 20px;
+    }
+    .kisi-bilgi-2{
+        padding: 20px 30px;
+    }
+    .kisi-bilgi-2 span{
+        font-size: 12px;
+    }
 }
